@@ -132,6 +132,28 @@ export const projects = [
 
 export const experiences = [
   {
+    role: 'Data Science Intern',
+    organization: 'Future Interns',
+    context: 'Internship',
+    period: '1 Month',
+    highlights: [
+      'Worked on practical data science tasks involving data analysis and customer churn prediction using Python.',
+      'Analysed a Telco Customer Churn dataset, performing data cleaning and exploratory data analysis (EDA).',
+      'Used Python, Pandas, NumPy, and Matplotlib to explore factors influencing customer churn and derive meaningful insights.',
+    ],
+  },
+  {
+    role: 'Project Developer Intern',
+    organization: 'Sector X-13',
+    context: 'AR-Based Safe Chemistry Experimentation System · Internship',
+    period: 'Internship',
+    highlights: [
+      'Developing an Augmented Reality (AR) based chemistry learning application that allows students to explore virtual laboratory environments.',
+      'Enabling learners to interact with laboratory equipment and perform simulated chemical experiments safely.',
+      'Focused on making chemistry education interactive, accessible, and engaging.',
+    ],
+  },
+  {
     role: 'Freelance Web Developer',
     organization: 'TourTales',
     context: 'Freelance Client Project',
