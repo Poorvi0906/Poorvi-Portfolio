@@ -72,10 +72,10 @@ export default function Contact() {
             {submitted ? (
               <div className="contact__success" role="status">
                 <CheckCircle2 size={36} className="contact__success-icon" />
-                <h3>Message ready</h3>
+                <h3>Message received</h3>
                 <p>
-                  Thank you for reaching out! Connect this form to your preferred
-                  email endpoint or Formspree/EmailJS service when deploying.
+                  Thank you for reaching out! I appreciate your note and will get
+                  back to you soon.
                 </p>
                 <button
                   type="button"
