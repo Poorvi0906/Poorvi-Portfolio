@@ -1,0 +1,11 @@
+import './SectionHeader.css';
+
+export default function SectionHeader({ label, title, description }) {
+  return (
+    <div className="section-header">
+      <span className="section-label">{label}</span>
+      <h2 className="section-title">{title}</h2>
+      {description && <p className="section-description">{description}</p>}
+    </div>
+  );
+}

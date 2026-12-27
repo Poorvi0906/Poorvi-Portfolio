@@ -1,0 +1,79 @@
+.education__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.education__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 28px 32px;
+}
+
+.education__icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-cyan-dim);
+  color: var(--accent-cyan);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  flex-shrink: 0;
+}
+
+.education__body {
+  flex: 1;
+}
+
+.education__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.education__degree {
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.education__institution {
+  margin-top: 4px;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--accent-cyan-bright);
+}
+
+.education__period {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-cyan-dim);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+  color: var(--accent-cyan);
+  white-space: nowrap;
+}
+
+.education__focus {
+  margin-top: 14px;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.68;
+}
+
+@media (max-width: 700px) {
+  .education__card {
+    flex-direction: column;
+    padding: 22px 20px;
+  }
+
+  .education__top {
+    flex-direction: column;
+  }
+}

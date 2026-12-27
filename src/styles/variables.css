@@ -1,0 +1,46 @@
+:root {
+  /* Core Dark Navy Palette */
+  --bg-primary: #060b16;
+  --bg-secondary: #0b1222;
+  --bg-surface: rgba(15, 23, 42, 0.72);
+  --bg-surface-hover: rgba(20, 31, 56, 0.9);
+
+  /* Electric Cyan Accents */
+  --accent-cyan: #22d3ee;
+  --accent-cyan-bright: #38bdf8;
+  --accent-cyan-dim: rgba(34, 211, 238, 0.14);
+  --accent-cyan-glow: rgba(34, 211, 238, 0.28);
+
+  /* Text Hierarchy */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-accent: rgba(34, 211, 238, 0.36);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1120px;
+  --nav-height: 72px;
+  --section-padding: 104px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  /* Transitions */
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 72px;
+    --nav-height: 64px;
+  }
+}
